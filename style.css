@@ -1,0 +1,595 @@
+body{
+    height: 100%;
+    width: 95%;
+    padding: 2vw 0%;
+    background: white;
+    margin: 0.5VW 2VW;
+    font-family: Inter, sans-serif;
+}
+
+.nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+    font-family: Inter, sans-serif;
+}
+
+
+.area{
+    font-size: 1.5vw;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav a{
+    margin: 0 1vw;
+    text-decoration: none;
+    color: black;
+}
+
+.links-1{
+    font-weight: 600;
+    font-size: 1vw;
+}
+
+.nav-last{
+    position: relative;
+}
+.nav button{
+    padding: 0.6vw 1vw;
+    font-size: 1vw;
+    font-weight: 600;
+    border: none;
+    border-radius: 2.5vw;
+    background: #485c11;
+    cursor: pointer;
+    font-family: Inter, sans-serif;
+    color: white;
+    font-size: 0.8vw;
+}
+
+.nav-last i{
+    color: white;
+    position: absolute;
+    left: 5.3vw;
+    top: 0.5vw;
+}
+
+.head {
+    width: 100%;
+    margin-top: 2vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* Heading */
+.head h1 {
+    font-size: 12vw;
+    font-weight: 800;
+    font-family: "Instrument Serif", serif;
+    margin-bottom: 10vw;
+}
+
+/* Green background block */
+.desktop {
+    width: 100%;
+    height: 25vw;
+    background: #8e9c78;
+    border-radius: 5vw;
+}
+
+/* Overlay desktop image */
+.overlay-image {
+    position: absolute;
+    width: 65vw;
+    bottom: 0.1vw;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.main{
+    width: 95%;
+    padding: 2vw 0%;
+    margin: 0.5VW 2VW;
+}
+
+.logo-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4vw;
+    margin-top: 5vw;
+}
+
+.p-tags {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.p1 {
+    font-size: 1vw;
+    font-weight: 300;
+    color: #485c11;
+}
+
+.p2 {
+    font-size: 4vw;
+    font-weight: 500;
+    font-family: playfair display, sans-serif;
+}
+
+.p3 {
+    font-size: 1.5vw;
+    font-weight: 350;
+    color: #707070;
+}
+
+.parent-div {
+    display: flex;
+    padding-top: 10vw;
+    gap: 0.5vw;
+}
+
+.first {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.second {
+     width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.third {
+     width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.fourth {
+     width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.parent-div p{
+    color: #707070;
+}
+
+.hero-image{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10vw;
+}
+
+.see_the_pic{
+    width: 100%;
+    display: flex;
+    padding-top: 10vw;
+
+}
+
+.text-content{
+    padding-right: 5vw;
+}
+
+.p-1{
+    font-size: 4vw;
+    font-weight: 600;
+    font-family: playfair display, sans-serif;
+}
+
+.p-2{
+    font-size: 1.5vw;
+    font-weight: 350;
+    color: #707070;
+}
+
+.p-3{
+    display: flex;
+    gap: 2vw;
+}
+
+.p-3{
+    display: flex;
+    gap: 2vw;
+}
+
+.p-3p{
+     color: #707070;    
+}
+
+.text-content button{
+    margin-top: 2vw;
+    padding: 1.5vw 3vw;
+    font-size: 1.5vw;
+    font-weight: 700;
+    border: none;
+    border-radius: 2.5vw;
+    background: #dfecc6;
+    cursor: pointer;
+    font-family: Inter, sans-serif;
+    color: black;
+}
+
+
+.specification{
+    width: 100%;
+    margin-top: 10vw;
+}
+
+.headings{
+    width: 50%;
+    height: 50%;
+    margin: 0 auto;
+    justify-content: center;
+    text-align: center;
+}
+
+.why{
+    font-size: 4vw;
+    font-weight: 600;
+    font-family: playfair display, serif;
+}
+.headings h4{
+    font-size: 1vw;
+    font-weight: 600;
+    color: #485c11;
+    margin-bottom: 1vw;
+}
+
+.why-p{
+    font-size: 1.5vw;
+    font-weight: 350;
+    color: #707070;
+    margin-top: 1vw;
+}
+
+.headings button{
+      margin-top: 2vw;
+    padding: 1.5vw 3vw;
+    font-size: 1.5vw;
+    font-weight: 700;
+    border: none;
+    border-radius: 2.5vw;
+    background: #dfecc6;
+    cursor: pointer;
+    font-family: Inter, sans-serif;
+    color: black;
+}
+
+/* ====================================================== */
+
+.comparison-wrapper {
+    max-width: 62.5vw;
+    margin-inline: auto;
+    margin-top: 8vw;
+}
+
+.comparison-table {
+    border: 0.08vw solid #e6e6e6;
+    border-radius: 0.9vw;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.comparison-table .row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    border-bottom: 0.08vw solid #f0f0f0;
+}
+
+.comparison-table .row:last-child {
+    border-bottom: none;
+}
+
+.comparison-table .col {
+    padding: 1.1vw 1.4vw;
+    font-size: 0.9vw;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 0.6vw;
+    line-height: 1.4;
+}
+
+.comparison-table .header {
+    background: #fafafa;
+    font-weight: 600;
+}
+
+.comparison-table .header .col {
+    font-size: 1vw;
+}
+
+.comparison-table .area {
+    font-weight: 500;
+}
+
+.comparison-table .check {
+    font-size: 0.9vw;
+    color: #22c55e;
+}
+
+.comparison-table .check.purple {
+    color: #7c3aed;
+}
+
+.comparison-table .cross {
+    font-size: 0.9vw;
+    color: #9ca3af;
+}
+
+/* ======================================================= */
+
+.balls{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10vw;
+    gap: 4vw;
+}
+
+.balls-para{
+    width: 100%;
+}
+
+.balls-p1{
+    font-size: 2vw;
+    width: 50%;
+    font-weight: 350;
+    font-family: libre baskerville, serif;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 4vw;
+}
+
+.balls-p2{
+    color: black;
+    width: 50%;
+    margin: 0 auto;
+    margin-top: 5vw;
+}
+
+
+.balls-p3{
+    color: #485c11;
+    width: 50%;
+    margin: 0 auto;
+    margin-top: 1vw;
+}
+
+
+.success{
+    width: 100%;
+    margin-top: 5vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+.success p{
+    font-size: 3vw;
+    font-weight: 600;
+    font-family: playfair display, serif;
+    color: black;
+}
+
+.success button{
+    border-radius: 4vw;
+    background: #dfecc6;
+    cursor: pointer;
+    font-family: Inter, sans-serif;
+    color: black;
+    border: none;
+    padding: 0.5vw 2vw;
+    height: 5vw;
+    width: 12vw;
+    margin-top: 1.5vw;
+}
+
+
+.configure{
+    width: 100%;
+    margin-top: 3vw;
+    display: flex;
+    gap: 2vw;
+}
+
+
+.configure-p{
+    font-size: 5vw;
+    font-weight: 500;
+    font-family: Inter, sans-serif;
+    color: #9ca3af;
+    padding: 3vw;
+}
+
+.cp-1{
+    font-size: 1.8vw;
+    font-weight: 450;
+    color: black;
+    font-family: playfair display, serif;
+}
+
+.cp-2{
+    font-size: 1.2vw;
+    font-weight: 450;
+    color: #9ca3af;
+    font-family: Inter, sans-serif;
+}
+
+.last-img{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 5vw;
+}
+
+
+.contact{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.last-button button{
+    padding: 0.6vw 1vw;
+    font-size: 1vw;
+    font-weight: 600;
+    border: none;
+    border-radius: 2.5vw;
+    background: #485c11;
+    cursor: pointer;
+    font-family: Inter, sans-serif;
+    color: white;
+    font-size: 0.8vw;
+    width: 30vw;
+}
+
+.last-button i{
+    color: white;
+    position: absolute;
+    left: 49.7vw;
+    top: 10.3vw;
+}
+
+.footer{
+    width: 100%;
+    height: 10vw;
+    background: #f5f5f5;
+    margin-top: 10vw;
+    display: flex;
+    flex-direction: column;
+    gap: 4vw;
+}
+
+.footer1{
+    display: flex;
+    width: 100%;
+    gap: 1vw;
+}
+.footer1 p{
+    font-size: 1vw;
+    color: black;
+    font-weight: 600;
+}
+
+.footer2{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    color:  #485c11;
+}
+
+.footer-logo{
+    display: flex;
+    gap: 1.5vw;
+}
+
+/* ================================================================ */
+
+@media screen and (min-width: 800px) and (max-width: 1279px) {
+    
+    .nav button{
+        font-size: 1vw;
+        right: 0.2vw;
+    }
+
+    .nav-last i{
+    color: white;
+    position: absolute;
+    left: 6vw;
+    top: 0.5vw;
+}
+
+
+
+.last-img {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    margin-top: 5vw;
+}
+
+.parent-div {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2vw;
+        padding-top: 10vw;
+}
+
+.first, .second, .third, .fourth {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+.hero-image{
+    width: 30vw;
+    display: flex;
+    justify-content: center;
+    margin-top: 10vw;
+}
+
+.see_the_pic{
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+}
+
+.balls{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 10vw;
+    gap: 4vw;
+}
+
+.balls-p1{
+    font-size: 4vw;
+    width: 100%;
+    font-weight: 350;
+    font-family: libre baskerville, serif;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 4vw;
+}
+
+.balls-p4{
+    display: flex;
+    width: 20%;
+}
+
+.balls-p3{
+    color: #485c11;
+    /* width: 50%; */
+    /* margin: 0 auto; */
+    margin-top: 1vw;
+}
+
+.balls-p2{
+    color: black;
+    /* width: 50%; */
+    /* margin: 0 auto; */
+    margin-top: 5vw;
+}
